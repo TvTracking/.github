@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="TvTracking">
+  <defs>
+    <linearGradient id="tvScreen" x1="14" y1="16" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4E7A4E"/>
+      <stop offset="1" stop-color="#345636"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="27" stroke="#345636" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="32" cy="32" r="27" stroke="#4E7A4E" stroke-width="3" stroke-linecap="round"
+    stroke-dasharray="169.6" stroke-dashoffset="47.5" transform="rotate(-90 32 32)"/>
+  <circle cx="32" cy="5" r="3.4" fill="#E0A060"/>
+  <rect x="15" y="17" width="34" height="26" rx="8" fill="url(#tvScreen)"/>
+  <circle cx="32" cy="30" r="7.5" stroke="#fff" stroke-opacity="0.95" stroke-width="2.4"/>
+  <path d="M32 30 V25.5 M32 30 L35 32" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24 47 l3 -4 M40 47 l-3 -4" stroke="#4E7A4E" stroke-width="3" stroke-linecap="round"/>
+</svg>
